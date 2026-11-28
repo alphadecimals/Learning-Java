@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.university.aliendefense.AlienDefenseTest
+-------------------------------------------------------------------------------
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.388 s -- in com.university.aliendefense.AlienDefenseTest
